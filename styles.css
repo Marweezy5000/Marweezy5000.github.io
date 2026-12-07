@@ -288,6 +288,30 @@ a:hover { color: var(--ink); }
 }
 .log-next { margin-top: 1.25rem; font-size: var(--text-sm); color: var(--muted); }
 
+/* Case studies: longer cards with labeled parts and one pull quote */
+.cases { gap: 2rem; }
+.case { padding: 1.5rem 1.75rem 1.75rem; }
+.case > p + p { margin-top: 0.75rem; }
+.case-label {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--blue);
+  margin: 1.5rem 0 0.4rem;
+}
+.case .focus { margin-top: 0.25rem; }
+.pullquote {
+  margin: 1rem 0;
+  padding: 0.9rem 1.1rem;
+  background: var(--sun);
+  border: var(--outline);
+  border-radius: 12px;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  line-height: 1.3;
+}
+
 /* What I do */
 .skills { margin: 0; display: grid; gap: 2.25rem; }
 .skill dt {

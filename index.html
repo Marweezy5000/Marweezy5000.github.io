@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mario Estrada |Care coordination and case management</title>
-  <meta name="description" content="Bilingual care coordinator and case manager in Moline, Illinois, learning to build tools that make care easier to navigate.">
+  <title>Mario Estrada | UX research and human-computer interaction</title>
+  <meta name="description" content="Mario Estrada is a bilingual care coordinator in Moline, Illinois, moving into UX research and human-computer interaction, with case studies from his work at a digital health startup.">
 
   <!-- Fonts: Lilita One (chunky, rounded, game-title feel) for headings,
        Atkinson Hyperlegible for everything else. Atkinson was designed by the
@@ -25,7 +25,8 @@
     <a class="wordmark" href="#top">Mario Estrada</a>
 
     <nav class="site-nav" aria-label="Main">
-      <a href="#ai">AI projects</a>
+      <a href="#work">Case studies</a>
+      <a href="#learning">Learning</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -39,72 +40,123 @@
         <img src="avatar.png" alt="" width="32" height="32">
       </button>
 
-      <h1 class="hero-title">Bringing AI into care coordination.</h1>
+      <h1 class="hero-title">Designing technology around the people who use it.</h1>
 
       <p class="hero-intro">
-        I'm Mario, a case manager and care coordinator in Moline, Illinois, with more than 15 years in healthcare. I'm learning to apply AI to the work I know best, and this site is where I show what I build as I go.
+        I'm Mario, a bilingual care coordinator in Moline, Illinois, moving into UX research and human-computer interaction. Fifteen years of sitting with patients and families taught me to listen for where things break. Now I'm learning the research methods to turn that into products people can actually use.
       </p>
 
       <div class="hero-actions">
-        <a class="button button-primary" href="#contact">Get in touch</a>
-        <a class="button button-quiet" href="#ai">See what I'm building</a>
+        <a class="button button-primary" href="#work">See my case studies</a>
+        <a class="button button-quiet" href="#contact">Get in touch</a>
       </div>
     </section>
 
-    <!-- ============ AI PROJECTS ============
-         To add a project: copy one <li class="log-entry"> block, paste it at the
-         top of the list (newest first) and change the date, status, title and text. -->
-    <section class="section" id="ai" aria-labelledby="ai-title">
-      <h2 class="section-title" id="ai-title">Building with AI</h2>
+    <!-- ============ CASE STUDIES ============
+         To add a case study: copy one <li class="log-entry case"> block, paste it
+         at the top of the list (newest first) and change the text.
+         Privacy rule: no member information and no company-confidential details. -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <h2 class="section-title" id="work-title">Case studies</h2>
 
       <div class="ai-body">
         <p class="ai-lead">
-          After 15 years of assessments, care plans and phone calls, I know where care coordination gets stuck. Now I'm learning where AI can actually help, and testing it by building things myself.
+          Work from my current role at a digital health startup, where I support members through their treatment and build tools for my team. Details are generalized on purpose: no member information, no confidential company details.
         </p>
 
-        <h3 class="sub-title">Where I'm focused</h3>
-        <ul class="focus">
-          <li><strong>Assessments and documentation.</strong> Less time typing notes, more time with the person in front of you.</li>
-          <li><strong>Care plans.</strong> Drafts that pull together history, needs and local resources for a care manager to review and adjust.</li>
-          <li><strong>Outreach in English and Spanish.</strong> Clear, consistent follow-ups so members know what happens next.</li>
-        </ul>
+        <ol class="log cases">
+          <!-- Case study 1 -->
+          <li class="log-entry case">
+            <p class="log-meta"><span class="status">In daily use</span> 2026</p>
+            <h3 class="log-title">A daily prioritization report my team actually uses</h3>
 
-        <h3 class="sub-title">Build log</h3>
-        <ol class="log">
-          <li class="log-entry">
-            <p class="log-meta"><span class="status">Live</span> November 2026</p>
-            <h4 class="log-title">This website</h4>
-            <p>My first build with Claude Code, an AI coding tool. I went from an empty folder to a live site in a day, learning how files, version history and publishing work along the way.</p>
+            <h4 class="case-label">The problem</h4>
+            <p>Every morning my team gets a large spreadsheet of assigned members. Each of us filtered it by hand against a multi-tab rules document to decide who needed outreach that day. It was slow, inconsistent from person to person, and easy to miss someone.</p>
+
+            <h4 class="case-label">What I built</h4>
+            <p>A shared AI workspace in Claude that turns the daily spreadsheet into the same formatted report for everyone: a short "at a glance" summary, color-coded priority tables, a notes column with next steps, and a separate "Flags for your confirmation" section.</p>
+
+            <h4 class="case-label">Design decisions</h4>
+            <ul class="focus">
+              <li><strong>Clear roles.</strong> The AI pulls and sorts; the person reviews and decides.</li>
+              <li><strong>Flag it, don't guess.</strong> When rules conflict or something is unclear, the tool raises it for a human instead of quietly picking an answer.</li>
+              <li><strong>Built-in self-checks.</strong> Count checks prove the report didn't drop anyone.</li>
+            </ul>
+
+            <h4 class="case-label">The iteration that mattered most</h4>
+            <p>The first version followed the rules exactly as written, and a new member disappeared from the report because a follow-up timing rule filtered them out. I caught it and redesigned the logic so every new member is always visible, with a column showing when they become due.</p>
+            <blockquote class="pullquote">Rules that decide who is due should not decide who is visible.</blockquote>
+            <p>That shift, from following the spec to protecting what the user actually needs, is the core of this project.</p>
+
+            <h4 class="case-label">Rollout and what users told me</h4>
+            <p>I shared the tool across my team and taught coworkers how to use it, including many who had never used an AI tool before. A week or two later I checked in with them. They were using it with confidence, and one coworker said her daily prioritization went from <strong>about 4 hours to about 30 minutes</strong>.</p>
+
+            <h4 class="case-label">What I'd do next</h4>
+            <p>Gather feedback more systematically, with short structured check-ins and before-and-after time estimates from more teammates, so the results rest on more than one standout example.</p>
+          </li>
+
+          <!-- Case study 2 -->
+          <li class="log-entry case">
+            <p class="log-meta"><span class="status">Ongoing</span> 2026</p>
+            <h3 class="log-title">AI as a drafting and thinking partner, with a human in charge</h3>
+
+            <h4 class="case-label">Drafting messages</h4>
+            <p>I use Claude to draft member messages in a warm, consistent tone that fits our communication guidelines. I describe the situation in general terms, review every draft and edit before anything is sent. The AI prepares; I decide.</p>
+
+            <h4 class="case-label">Thinking ideas through</h4>
+            <p>Before I bring an idea to others, I use Claude to pressure-test it: talking through tradeoffs, asking it to push back, and turning rough thoughts into clear proposals.</p>
+
+            <h4 class="case-label">What I learned</h4>
+            <p>AI is most useful when I give it clear structure, examples and a defined role, and when a person stays responsible for the judgment calls. In healthcare, where a message can affect someone's treatment, that boundary is a design requirement, not a nice-to-have.</p>
           </li>
         </ol>
-        <p class="log-next">More projects coming as I build them.</p>
+        <p class="log-next">More case studies coming as I complete them.</p>
       </div>
     </section>
 
-    <!-- ============ WHAT I DO ============ -->
-    <section class="section" id="what-i-do" aria-labelledby="what-i-do-title">
-      <h2 class="section-title" id="what-i-do-title">What I do</h2>
+    <!-- ============ HOW I WORK ============ -->
+    <section class="section" id="approach" aria-labelledby="approach-title">
+      <h2 class="section-title" id="approach-title">What I bring to research</h2>
 
       <dl class="skills">
         <div class="skill">
-          <dt>Case management</dt>
+          <dt>Listening for what people actually need</dt>
           <dd>
-            Needs assessments, care plans and follow-through. My favorite part is sitting down with someone, understanding their whole situation and building a plan that actually fits their life.
+            Years of in-depth needs assessments taught me how to run a conversation that gets past the first answer. That is the heart of a good user interview.
           </dd>
         </div>
         <div class="skill">
-          <dt>Care coordination</dt>
+          <dt>Seeing the whole journey</dt>
           <dd>
-            Referrals, appointments, insurance and community resources. I work with providers, nurses, social workers and home care agencies to close the gaps people fall through.
+            Care coordination means following a person across providers, insurers, apps and phone calls, and noticing where they fall through the gaps. It's journey mapping done by hand, every day.
           </dd>
         </div>
         <div class="skill">
-          <dt>Bilingual care</dt>
+          <dt>Designing for people who often get left out</dt>
           <dd>
-            Fluent in English and Spanish, so patients and families can talk through their care in the language they're most comfortable with.
+            Older adults, people with disabilities and Spanish-speaking families. I'm fluent in English and Spanish, so I can research with people in the language they're most comfortable in.
           </dd>
         </div>
       </dl>
+    </section>
+
+    <!-- ============ LEARNING ============ -->
+    <section class="section" id="learning" aria-labelledby="learning-title">
+      <h2 class="section-title" id="learning-title">What I'm learning</h2>
+
+      <div class="now">
+        <p class="now-lead">
+          I'm studying UX research and human-computer interaction through the Interaction Design Foundation, and practicing each method as I learn it.
+        </p>
+        <ul class="focus">
+          <li><strong>Now: User Research, Methods and Best Practices.</strong> Interviews, usability testing, observation and turning findings into decisions.</li>
+          <li><strong>Next: Human-Computer Interaction foundations</strong>, and how perception and memory shape what people can use.</li>
+          <li><strong>Then: Accessibility</strong>, with a focus on older adults and people with disabilities.</li>
+        </ul>
+        <p class="now-next">
+          Where I'm headed: research on how older adults and people with disabilities use AI for everyday independence.
+        </p>
+      </div>
     </section>
 
     <!-- ============ EXPERIENCE (newest first) ============ -->
@@ -155,7 +207,7 @@
 
       <div class="contact-body">
         <p>
-          I'm open to care coordination and case management work, and I'd love to talk with anyone using AI to make care easier to navigate.
+          I'd love to talk with UX researchers, product designers and anyone building health technology for older adults and people with disabilities. I'm open to mentorship, research collaborations and volunteer projects.
         </p>
         <div class="hero-actions">
           <a class="button button-primary" href="mailto:marioparty1990@gmail.com">Email me</a>
