@@ -61,11 +61,45 @@
 
       <div class="ai-body">
         <p class="ai-lead">
-          Work from my current role at a digital health startup, where I support members through their treatment and build tools for my team. Details are generalized on purpose: no member information, no confidential company details.
+          Work from my current role at a digital health startup, where I support members through their treatment and build tools for my team, plus projects I build to learn new tools. Details are generalized on purpose: no member information, no confidential company details.
         </p>
 
         <ol class="log cases">
           <!-- Case study 1 -->
+          <li class="log-entry case">
+            <p class="log-meta"><span class="status">In weekly use</span> 2026</p>
+            <h3 class="log-title">An AI reviewer that checks my site for accessibility, and can't change a thing</h3>
+
+            <h4 class="case-label">The problem</h4>
+            <p>Accessibility means everyone can use a website, including people with disabilities, older adults and people who browse with a keyboard or a screen reader. Problems are easy to miss when you don't run into them yourself. I also wanted to learn Claude Code by building something real and live, not just reading about it. An accessibility checker for my own portfolio gave me both: a practice project and a head start on what I'm studying next.</p>
+
+            <h4 class="case-label">Design decisions</h4>
+            <p>I didn't know what an accessibility review should cover, or how GitHub and Claude Code fit together. So I brainstormed with Claude, asking questions until I understood enough to write the agent's instructions myself.</p>
+            <ul class="focus">
+              <li><strong>Find, don't fix.</strong> The agent reports problems; I decide what to change.</li>
+              <li><strong>Locked to read-only.</strong> The agent can only read and search files. It was never given the tools to edit, so it can't change my site, even by mistake.</li>
+              <li><strong>"Check manually" instead of guessing.</strong> When it isn't sure, it flags the item for a person.</li>
+              <li><strong>A report anyone can act on.</strong> Every finding has a severity, a file and line number, a plain-English explanation and a suggested fix.</li>
+            </ul>
+
+            <h4 class="case-label">How it works</h4>
+            <p>The agent checks seven things: image descriptions (alt text), color contrast, heading order, link wording, form labels, page language and title, and whether everything can be reached with a keyboard. I ask Claude to check a page, and the agent returns a report sorted by severity, most serious first. It lives in my website's repository, next to the code it reviews, but visitors never see it.</p>
+
+            <h4 class="case-label">What the first audit found</h4>
+            <p>I expected a long list of problems. Instead, my site was mostly in good shape: every text color passed, the headings were in order and every link and button could be reached by keyboard.</p>
+            <p>The one real issue was something I'd never have noticed. The yellow outline that shows keyboard users where they are on the page measured only <strong>1.2 to 1.6:1</strong> contrast against my light backgrounds, below the <strong>3:1</strong> minimum, and it affected every link and button. I changed it to dark indigo, which measures <strong>6.3 to 15:1</strong>. I also fixed two smaller issues: a button whose name described a picture instead of what it does, and a link that opened a new tab without warning.</p>
+            <p>Then I followed the full cycle: audit, fix, review the changes in a pull request and publish.</p>
+
+            <h4 class="case-label">What I learned</h4>
+            <p>Every finding explained what was wrong, why it mattered and how to fix it. That turned a checklist into a lesson in code I had never written.</p>
+            <blockquote class="pullquote">An audit that explains why teaches you as much as it checks.</blockquote>
+            <p>I also learned how GitHub works as a review step between a draft and the live site. I make changes on a separate branch, save them as commits, review them in a pull request and only then merge them into the version the public sees. And I learned I can pick up an unfamiliar area quickly by brainstorming with AI and pushing it with questions, while I make the decisions.</p>
+
+            <h4 class="case-label">What I'd do next</h4>
+            <p>Run the agent at least once a week, and again whenever the site changes. Keep improving it as my site grows, and test it each time. Longer term, I want to extend it to Spanish: checking that Spanish pages are marked as Spanish in the code, so screen readers pronounce them correctly, and designing with Spanish-speaking visitors in mind.</p>
+          </li>
+
+          <!-- Case study 2 -->
           <li class="log-entry case">
             <p class="log-meta"><span class="status">In daily use</span> 2026</p>
             <h3 class="log-title">A daily prioritization report my team actually uses</h3>
@@ -95,7 +129,7 @@
             <p>Gather feedback more systematically, with short structured check-ins and before-and-after time estimates from more teammates, so the results rest on more than one standout example.</p>
           </li>
 
-          <!-- Case study 2 -->
+          <!-- Case study 3 -->
           <li class="log-entry case">
             <p class="log-meta"><span class="status">Ongoing</span> 2026</p>
             <h3 class="log-title">AI as a drafting and thinking partner, with a human in charge</h3>
