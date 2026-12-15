@@ -17,7 +17,7 @@
   --blue:       #2356C9; /* section titles and links */
   --grass:      #3DBB4F; /* pixel grass */
   --grass-dark: #2A8F3B;
-  --sun:        #FFC83D; /* the warm accent: main buttons, focus, current job */
+  --sun:        #FFC83D; /* the warm accent: main buttons, current job */
   --muted:      #4A4870; /* secondary text */
   --line:       #C9D6EA; /* quiet lines */
 
@@ -68,7 +68,7 @@ a { color: var(--blue); text-underline-offset: 0.2em; }
 a:hover { color: var(--ink); }
 
 :focus-visible {
-  outline: 3px solid var(--sun);
+  outline: 3px solid var(--ink);
   outline-offset: 3px;
 }
 
